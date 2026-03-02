@@ -1,0 +1,325 @@
+@media screen and (max-width:1440px) {
+    .header .container{
+        max-width: 100%;
+    }
+    .tokocols{
+        min-height: 202px;
+    }
+    .tokencols{
+        min-height: 163px;
+    }
+    .block-logo {
+        padding: 0px 15px;
+    }
+    
+    .offcanvas ul.navbar-nav li.nav-item {
+        margin: 0px 11px;
+    }
+    
+    .navbtns {
+        gap: 14px;
+    }
+
+    .what-newSec{
+        margin-bottom: 0px;
+    }
+    
+}
+
+
+@media screen and (max-width:1199px) {
+    body{
+        overflow-x: hidden;
+        overflow-y: scroll;
+    }
+    h1{
+        font-size: 40px;
+        line-height: normal;
+    }
+    h4{
+        font-size: 22px;
+    }
+    h5{
+        font-size: 18px;
+    }
+    h6{
+        font-size: 16px;
+    }
+    p{
+        font-size:16px;
+    }
+    .mb-120 {
+        margin-bottom: 70px;
+    }
+    h6{
+        font-size: 14px;
+    }
+    .navbtns .btn{
+        padding: 6px 12px 12px 12px;
+    }
+    .block-logo {
+        padding: 0px 15px;
+    }
+    
+    .offcanvas ul.navbar-nav li.nav-item {
+        margin: 0px 6px;
+    }
+    
+    .navbtns {
+        gap: 14px;
+    }
+    .imgbanner{
+        scale: 0.8;
+    }
+    
+
+    .nav-item .nav-link {
+        font-size: 16px;
+    }
+    
+    .navbtns .loginbtn {
+        font-size: 16px;
+        padding: 8px 20px;
+    }
+    
+    .navbtns .bluebtn {
+        font-size: 16px;
+        padding: 8px 20px;
+    }
+    .what-newSec{
+        margin-bottom: 0px;
+       
+
+    }
+    .what-newSec p.mb-md-4 {
+        margin-bottom: 0.5rem!important;
+    }
+
+}
+
+@media screen and (max-width:991px) {
+    .navbar-collapse {
+        background-color: var(--body-bgcolor);
+        z-index: 99999;
+        padding: 20px 30px;
+    }
+    .headerimg{
+        height: 100%;
+    } 
+    small{
+        font-size: 11px;
+        
+
+    }
+    .what-newSec{
+        margin-bottom: 70px;
+        padding: 0;
+
+    }
+    .mb-120 {
+        margin-bottom: 50px;
+    }
+    .portfolioSec{
+        margin-bottom: 50px;
+    }
+    .tokocols{
+        min-height: 258px;
+    }
+    .tokencols{
+        min-height: 184px;
+    }
+
+    .bprotfolio .item::after {
+        height: 100%;
+    }
+    .offcanvas ul.navbar-nav{
+        flex-direction: column;
+    }
+
+    .offcanvas ul.navbar-nav li.nav-item a{
+        color: var(--text-black);
+        padding: 13px 0;
+    }
+    .main-menu{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+
+    .bannersec {padding: 70px 0;}
+
+.menu-sec-header .btn.btn-primary {
+    background-color: transparent;
+    border: none;
+    margin-right: auto;
+    width: 100%;
+    text-align: right;
+}
+
+.menu-sec-header .btn.btn-primary .fa-solid {
+    font-size: 35px;
+    font-weight: 300;
+}
+
+.menu-sec-header button.btn-close.text-reset {
+    margin-left: auto;
+    margin-right: 0;
+    opacity: 1;
+}
+
+.navbtns {
+    margin-top: 35px !important;
+}
+
+
+
+}
+
+@media screen and (max-width:767px) {
+    h1{
+        font-size: 25px;
+        line-height: normal;
+    }
+    h4{
+        font-size:25px;
+    }
+    h5{
+        font-size:20px;
+        margin-bottom: 13px;
+    }
+    h6{
+        font-size: 20px;
+    }
+ 
+    small{
+        font-size:12px;
+        
+    }
+    .mb-5 {
+        margin-bottom: 1rem!important;
+    }
+    .mb-120 {
+        margin-bottom: 30px;
+    }
+    .offcanvas ul.navbar-nav{
+        flex-direction: column;
+    }
+
+    .offcanvas ul.navbar-nav li.nav-item a{
+        color: var(--text-black);
+    }
+   
+    .main-menu{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .navbtns{
+        padding: 0px 15px;
+    }
+.what-newSec{
+    margin-bottom: 70px;
+}
+
+    .main-content {
+        margin: 0 auto;
+        flex-direction: column-reverse;
+    }
+    .left-content{
+        margin-bottom: 30px;
+        text-align: center;
+    }
+    .left-content .bluebtn{
+        margin: 0 auto;
+    }
+    .newcontent{
+        padding: 20px 15px 0px 15px;
+    }
+    p.date {
+        margin-top: 15px;
+    }
+    
+    .newcontent .textpart{
+        padding: 15px 0px;
+       
+    }
+   
+    .portfolioSec{
+        margin-bottom: 70px;
+    }
+    .portfolioSec p{
+        font-size: 13px;
+        line-height: 20px;
+    }
+    .tokocols{
+        min-height:150px;
+    }
+    .tokencols{
+        min-height: 130px;
+    }
+
+    .what-newSec .imagepart img {
+        width: 100%;
+    }
+    .tokonomicsSec .mb-5 {
+        margin-bottom: 15px !important;
+    }
+    
+    header.header {
+        padding: 10px 0;
+    }
+    
+    .block-logo {
+        padding: 0;
+        border: none;
+    }
+    
+    .bannersec {
+        padding: 25px 0 30px;
+    }
+    .portfolioSec .text {
+        padding: 0px 15px 15px 15px;
+    }
+    .footerlinks li a{font-size: 16px;}
+    .testimonialSec {
+        padding-bottom: 35px;
+    }
+    .FutureProspectsSec ul li {
+        padding-bottom:10px;
+    }
+    .FutureProspectsSec h5 {
+        font-size: 18px;
+    }
+
+}
+
+
+
+
+/************menu css*****************/
+
+@media only screen and (min-width: 993px){
+
+    
+    .offcanvas {
+        position: relative !important;
+        visibility: visible;
+        left: auto !important;
+        right: 0;
+        top: 0 !important;
+        opacity: 1;
+        transform: translateY(0) !important;
+        background-color: transparent !important;
+        width: 100% !important;
+    }
+    
+    
+    
+    .offcanvas .offcanvas-header {
+        display: none;
+    }
+    
+    a.btn.btn-primary {
+        display: none;
+    }   
+}
